@@ -41,7 +41,7 @@ The lines that start with `A` are audio encoders. For example of two already in 
  A..... flac                 FLAC (Free Lossless Audio Codec)
 ```
 
-## Custom "Run After" Scripts
+## Custom After Conversion Commands
 
 You can either use a built-in or custom command to run after the conversion completes. These are still in early trial, so I apologize for any errors you may encounter, please open an issue if you experience one! 
 
@@ -62,10 +62,7 @@ So in the config file itself would look like:
 }
 ```
 
-When you re-launch FastFlix, the option for "test" should now appear in the drop down list.
-
-![example custom run after](https://user-images.githubusercontent.com/3275435/94630139-72d16500-028a-11eb-89a8-ed3ee1f9bd40.PNG)
-
+When you re-launch FastFlix, the option for "test" should now appear in the drop down list on the "Command List" tab.
 
 
 
