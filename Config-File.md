@@ -3,7 +3,7 @@ FastFlix has a few settings that can be customized via the config file. Most of 
 On startup, the logs will say where the config file is located, for example: 
 
 ```
-2020-10-19 23:27:47 Laptop fastflix[2604] DEBUG Using config file "C:\Users\Me\AppData\Roaming\FastFlix\fastflix.json"
+2020-10-19 23:27:47 fastflix DEBUG Using config file "C:\Users\Me\AppData\Roaming\FastFlix\fastflix.json"
 ```
 
 Example config file from 3.1.0: 
@@ -14,7 +14,11 @@ Example config file from 3.1.0:
   "work_dir": "C:\\Users\\teckc\\AppData\\Roaming\\FastFlix",
   "disable_update_check": false,
   "use_sane_audio": true,
-  "sane_audio_selection": ["aac","ac3","alac","dca","dts","eac3","flac","libfdk_aac","libmp3lame","libopus","libvorbis","libwavpack","mlp","opus","snoicls","sonic","truehd","tta","vorbis","wavpack"]
+  "sane_audio_selection": [
+    "aac","ac3","alac","dca","dts","eac3","flac",
+    "libfdk_aac","libmp3lame","libopus","libvorbis",
+    "libwavpack","mlp","opus","snoicls","sonic",
+    "truehd","tta","vorbis","wavpack"]
 }
 ```
 
