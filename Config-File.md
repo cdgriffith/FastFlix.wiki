@@ -12,6 +12,8 @@ Example config file from 3.1.0:
 {
   "version": "3.1.0",
   "work_dir": "C:\\Users\\teckc\\AppData\\Roaming\\FastFlix",
+  "ffmpeg": "C:\\Users\\Chris\\ffmpeg.exe",
+  "ffprobe": "C:\\Users\\Chris\\ffprobe.exe"
   "disable_update_check": false,
   "use_sane_audio": true,
   "sane_audio_selection": [
