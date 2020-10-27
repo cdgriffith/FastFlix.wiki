@@ -4,7 +4,7 @@ If you have "Burn In" subtitles enabled, this is probably the cause. The "overla
 
 ## Too many packets buffered for output stream 0:1.
 
-You need to increase the Max Musing Queue Size, command line equivalent: `-max_muxing_queue_size `1024`
+You need to increase the Max Musing Queue Size, command line equivalent: `-max_muxing_queue_size 1024`
 
 ## HDR colors washed out
 
