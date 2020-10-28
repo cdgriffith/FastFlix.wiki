@@ -10,4 +10,7 @@ You need to increase the Max Musing Queue Size, command line equivalent: `-max_m
 
 This is generally due to the color space not being transferred correctly. Possibly a bt2020 video was turned into a bt709. If it is happening with FastFlix please raise an issue with the MediaInfo text of the input and output video and the command FastFlix generated, would really help in fixing it fast or figuring out why it is behaving that way. 
 
+## Unrecognized option ... 
+
+You probably need to [update FFmpeg](https://github.com/cdgriffith/FastFlix/wiki/Updating-FFmpeg).
 
