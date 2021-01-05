@@ -14,3 +14,11 @@ This is generally due to the color space not being transferred correctly. Possib
 
 You probably need to [update FFmpeg](https://github.com/cdgriffith/FastFlix/wiki/Updating-FFmpeg).
 
+
+## qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+
+If you're on linux and experience this, you need to install some more packages for xcb. On Ubuntu those are: 
+
+```
+sudo apt install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev
+```
