@@ -1,19 +1,18 @@
-## High memory usage
+- [Linux](#linux)
+  * [Snap unsupported](#snap-unsupported)
+  * [qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.](#qtqpaplugin--could-not-load-the-qt-platform-plugin--xcb--in----even-though-it-was-found)
+  * [Fontconfig error: Cannot load config file from /etc/fonts/fonts.conf](#fontconfig-error--cannot-load-config-file-from--etc-fonts-fontsconf)
+- [FastFlix](#fastflix)
+  * [High memory usage](#high-memory-usage)
+  * [Too many packets buffered for output stream 0:1.](#too-many-packets-buffered-for-output-stream-0-1)
+  * [HDR colors washed out](#hdr-colors-washed-out)
+  * [Unrecognized option ...](#unrecognized-option-)
 
-If you have "Burn In" subtitles enabled, this is probably the cause. The "overlay" filter can use huge amounts of memory as [reported by Zeid164](https://github.com/cdgriffith/FastFlix/issues/104).
+# Linux
 
-## Too many packets buffered for output stream 0:1.
+## Snap unsupported
 
-You need to increase the Max Musing Queue Size, command line equivalent: `-max_muxing_queue_size 1024`
-
-## HDR colors washed out
-
-This is generally due to the color space not being transferred correctly. Possibly a bt2020 video was turned into a bt709. If it is happening with FastFlix please raise an issue with the MediaInfo text of the input and output video and the command FastFlix generated, would really help in fixing it fast or figuring out why it is behaving that way. 
-
-## Unrecognized option ... 
-
-You probably need to [update FFmpeg](https://github.com/cdgriffith/FastFlix/wiki/Updating-FFmpeg).
-
+Please refrain from using the `snap` version of `FFmpeg` as it has serval issues. If you do plan on using it, it will at minimum need installed with `devmode` enabled to work at all with 2-pass encodings. 
 
 ## qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
 
@@ -48,4 +47,25 @@ On Ubuntu / Debian:
 mv /etc/fonts /etc/fonts.bak
 sudo apt install fontconfig --reinstall
 ```
+
+# FastFlix 
+
+## High memory usage
+
+If you have "Burn In" subtitles enabled, this is probably the cause. The "overlay" filter can use huge amounts of memory as [reported by Zeid164](https://github.com/cdgriffith/FastFlix/issues/104).
+
+## Too many packets buffered for output stream 0:1.
+
+You need to increase the Max Musing Queue Size, command line equivalent: `-max_muxing_queue_size 1024`
+
+## HDR colors washed out
+
+This is generally due to the color space not being transferred correctly. Possibly a bt2020 video was turned into a bt709. If it is happening with FastFlix please raise an issue with the MediaInfo text of the input and output video and the command FastFlix generated, would really help in fixing it fast or figuring out why it is behaving that way. 
+
+## Unrecognized option ... 
+
+You probably need to [update FFmpeg](https://github.com/cdgriffith/FastFlix/wiki/Updating-FFmpeg).
+
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
