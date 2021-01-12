@@ -6,22 +6,40 @@ On startup, the logs will say where the config file is located, for example:
 2020-10-19 23:27:47 fastflix DEBUG Using config file "C:\Users\Me\AppData\Roaming\FastFlix\fastflix.json"
 ```
 
-Example config file from 3.1.0: 
+Example config file from 4.1.0: 
 
-```json
-{
-  "version": "3.1.0",
-  "work_dir": "C:\\Users\\teckc\\AppData\\Roaming\\FastFlix",
-  "ffmpeg": "C:\\Users\\Chris\\ffmpeg.exe",
-  "ffprobe": "C:\\Users\\Chris\\ffprobe.exe",
-  "disable_update_check": false,
-  "use_sane_audio": true,
-  "sane_audio_selection": [
-    "aac","ac3","alac","dca","dts","eac3","flac",
-    "libfdk_aac","libmp3lame","libopus","libvorbis",
-    "libwavpack","mlp","opus","snoicls","sonic",
-    "truehd","tta","vorbis","wavpack"]
-}
+```yaml
+continue_on_failure: true
+custom_after_run_scripts: {}
+disable_automatic_subtitle_burn_in: false
+disable_update_check: false
+disable_version_check: false
+ffmpeg: C:\Users\Chris\AppData\Roaming\FFmpeg\bin\ffmpeg.exe
+ffprobe: C:\Users\Chris\AppData\Roaming\FFmpeg\bin\ffprobe.exe
+flat_ui: true
+language: eng
+logging_level: 20
+sane_audio_selection:
+- aac
+- ac3
+- alac
+- dca
+- dts
+- eac3
+- flac
+- libfdk_aac
+- libmp3lame
+- libopus
+- libvorbis
+- libwavpack
+- snoicls
+- sonic
+- truehd
+- tta
+selected_profile: Standard Profile
+use_sane_audio: true
+version: 4.1.0b2
+work_path: D:\FastFlix
 ```
 
 ## Audio Encoders 
@@ -49,20 +67,10 @@ You can either use a built-in or custom command to run after the conversion comp
 
 To add you own, add a new key at the root structure of the config file named `"custom_after_run_scripts"`. Here is an example with a simple echo command. 
 
-```json
-  "custom_after_run_scripts": {"test": "echo 'test'"}
+```yaml
+  custom_after_run_scripts: {"test": "echo 'test'"}
 ```
 
-So in the config file itself would look like:
-
-```json
-{
-  "version": "3.1.0",
-  "work_dir": "C:\\Users\\teckc\\AppData\\Roaming\\FastFlix",
-  "disable_update_check": false,
-  "custom_after_run_scripts": {"test": "echo 'test'"}
-}
-```
 
 When you re-launch FastFlix, the option for "test" should now appear in the drop down list on the "Command List" tab.
 
