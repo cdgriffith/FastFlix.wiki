@@ -38,3 +38,14 @@ If you're still having issues please set the env variable `QT_DEBUG_PLUGINS=1` a
 QT_DEBUG_PLUGINS=1 ./FastFlix
 ```
 
+
+## Fontconfig error: Cannot load config file from /etc/fonts/fonts.conf
+
+Move the fonts folder to a new location, and reinstall `fontconfig` to force a reconfiguration. 
+
+On Ubuntu / Debian:
+```
+mv /etc/fonts /etc/fonts.bak
+sudo apt install fontconfig --reinstall
+```
+
