@@ -12,7 +12,6 @@ Check the pages on the right side for additional information ->
 * NVEncC (optional Nvidia encoder)
 * VCEEncC (optional AMD encoder)
 * hdr10plus_parser (optional)
-* mkvpropedit (optional)
 
 ## FFmpeg
 
@@ -42,10 +41,5 @@ You will have to download it, extract it, and link it in FastFlix settings (or a
 ## HDR10+ parser
 
 [hdr10plus_parser](https://github.com/quietvoid/hdr10plus_parser) by quietviod is a command line tool to extract HDR10+ metadata from video files. If it is on your path, you will be able to one click extract those files for re-encoding with via the UI. 
-
-
-## mkvpropedit
-
-mvpropedit is a program provided with [MKVToolNix](https://mkvtoolnix.download/downloads.html) that allows for fixing subtitle disposition (FFmpeg sets first subtitle track as default no matter what) 
 
 
