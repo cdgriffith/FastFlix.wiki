@@ -9,7 +9,8 @@ Check the pages on the right side for additional information ->
 # Third-party software
 
 * FFmpeg (required)
-* NVEncC (optional encoder)
+* NVEncC (optional Nvidia encoder)
+* VCEEncC (optional AMD encoder)
 * hdr10plus_parser (optional)
 * mkvpropedit (optional)
 
