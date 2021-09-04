@@ -29,8 +29,14 @@ Other options:
 
 [NVEncC](https://github.com/rigaya/NVEnc) by rigaya is an excellent encoder for using with your Nvidia graphics card. It supports HDR10 and even HDR10+! 
 
-You will have to download it, extract it, and add that folder to the PATH of your operating system. 
+You will have to download it, extract it, and link it in FastFlix settings (or add it's parent's folder to the PATH of your operating system). 
 
+
+## VCEEncC- AMD VCE hardware encoder
+
+[VCEEncC](https://github.com/rigaya/VCEEnc) by rigaya is an excellent encoder for using with your AMDgraphics card that supports HDR10.
+
+You will have to download it, extract it, and link it in FastFlix settings (or add it's parent's folder to the PATH of your operating system). 
 
 ## HDR10+ parser
 
