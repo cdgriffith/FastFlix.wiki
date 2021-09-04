@@ -25,18 +25,18 @@ Other options:
 * [FFmpeg compilation guide](https://trac.ffmpeg.org/wiki/CompilationGuide)
 
 
-## NVEncC - Nvidia NVENC hardware encoder
+## Hardware encoders
+
+FFmpeg has support for basic hardware encoding (FastFlix includes these for NVENC), however it does not support all options or HDR10. For the following external programs, you will have to download them separately, extract the files to a safe location, and link them in FastFlix settings (or add it's parent's folder to the PATH of your operating system).  
+
+### NVEncC - Nvidia NVENC hardware encoder
 
 [NVEncC](https://github.com/rigaya/NVEnc) by rigaya is an excellent encoder for using with your Nvidia graphics card. It supports HDR10 and even HDR10+! 
 
-You will have to download it, extract it, and link it in FastFlix settings (or add it's parent's folder to the PATH of your operating system). 
+### VCEEncC - AMD VCE hardware encoder
 
+[VCEEncC](https://github.com/rigaya/VCEEnc) by rigaya is an excellent encoder for using with your AMD graphics card that supports HDR10.
 
-## VCEEncC- AMD VCE hardware encoder
-
-[VCEEncC](https://github.com/rigaya/VCEEnc) by rigaya is an excellent encoder for using with your AMDgraphics card that supports HDR10.
-
-You will have to download it, extract it, and link it in FastFlix settings (or add it's parent's folder to the PATH of your operating system). 
 
 ## HDR10+ parser
 
