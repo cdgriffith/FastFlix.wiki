@@ -17,12 +17,36 @@ Check the pages on the right side for additional information ->
 
 The FFmpeg themselves do not provide pre-built binaries. Instead you have to either build it yourself or rely on someone else's kind efforts to do said work for you. 
 
-[BtbN's Windows FFmpeg builds](https://github.com/BtbN/FFmpeg-Builds) is the most complete build that I currently recommend for Windows users. You can find static downloads for Mac and Linux linked on [FFmpeg's download page](https://ffmpeg.org/download.html).
+You can find static downloads for Mac and Linux linked on [FFmpeg's download page](https://ffmpeg.org/download.html).
+
+### Windows
+
+[BtbN's Windows FFmpeg builds](https://github.com/BtbN/FFmpeg-Builds) is the most complete build that I currently recommend for Windows users. 
 
 Other options: 
 * [Windows FFmpeg (and more) auto builder](https://github.com/m-ab-s/media-autobuild_suite)
 * [Windows cross compile FFmpeg (build on linux)](https://github.com/rdp/ffmpeg-windows-build-helpers)
 * [FFmpeg compilation guide](https://trac.ffmpeg.org/wiki/CompilationGuide)
+
+### Linux
+
+As well as static binaries, you can compile it yourself to get the best compatibility with FastFlix. 
+
+If you want `rav1e` support, first install `cargo` for rust. 
+
+```
+curl https://sh.rustup.rs -sSf | sh -y
+```
+
+Then install dependence and build ffmpeg using markus-perl's [excellent build script](https://github.com/markus-perl/ffmpeg-build-script). (Currently using a custom fork for some features not yet included.)
+
+
+```
+sudo apt install build-essential curl libzip-dev libtool git -y
+git clone https://github.com/cdgriffith/ffmpeg-build-script.git 
+cd ffmpeg-build-script
+./build-ffmpeg -b --enable-gpl-and-non-free --latest
+```
 
 
 ## Hardware encoders
