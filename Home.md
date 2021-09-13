@@ -38,15 +38,16 @@ If you want `rav1e` support, first install `cargo` for rust.
 curl https://sh.rustup.rs -sSf | sh -y
 ```
 
-Then install dependence and build ffmpeg using markus-perl's [excellent build script](https://github.com/markus-perl/ffmpeg-build-script). (Currently using a custom fork for some features not yet included.)
-
+Then install dependence and build ffmpeg using markus-perl's [excellent build script](https://github.com/markus-perl/ffmpeg-build-script). 
 
 ```
 sudo apt install build-essential curl libzip-dev libtool git -y
-git clone https://github.com/cdgriffith/ffmpeg-build-script.git 
+git clone https://github.com/markus-perl/ffmpeg-build-script.git 
 cd ffmpeg-build-script
 ./build-ffmpeg -b --enable-gpl-and-non-free --latest
-```
+``` 
+
+Note: This repo currently mixes GPL and non-free together, so if you want support for x265/x264 you will also get options like `fdk-aac` and it becomes a non-redistributable build. You can use it yourself just fine, but cannot send it to other people / share it online. 
 
 
 ## Hardware encoders
