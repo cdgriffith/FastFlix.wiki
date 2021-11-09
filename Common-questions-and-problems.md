@@ -10,6 +10,11 @@
 
 # Linux
 
+## LibOpenGL.so.0 no shared object
+
+Make sure you have `libopengl0` installed through your package manager. It may go by a close but different name so may need to search for it.
+
+
 ## Snap unsupported
 
 Please refrain from using the `snap` version of `FFmpeg` as it has serval issues. If you do plan on using it, it will at minimum need installed with `devmode` enabled to work at all with 2-pass encodings. 
