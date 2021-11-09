@@ -1,4 +1,5 @@
 - [Linux](#linux)
+  * [LibOpenGL.so.0 no shared object](#snap-unsupported)
   * [Snap unsupported](#snap-unsupported)
   * [qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.](#qtqpaplugin--could-not-load-the-qt-platform-plugin--xcb--in----even-though-it-was-found)
   * [Fontconfig error: Cannot load config file from /etc/fonts/fonts.conf](#fontconfig-error--cannot-load-config-file-from--etc-fonts-fontsconf)
