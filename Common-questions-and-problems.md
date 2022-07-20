@@ -15,6 +15,14 @@
 
 Make sure you have `libopengl0` installed through your package manager. It may go by a close but different name so may need to search for it.
 
+## Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome.
+
+On Ubuntu 22.04 right now need to manually set the env variable QT_QPA_PLATFORM to wayland. 
+
+```
+QT_QPA_PLATFORM=wayland ./FastFlix
+```
+
 
 ## Snap unsupported
 
