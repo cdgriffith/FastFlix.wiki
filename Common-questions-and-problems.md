@@ -31,20 +31,21 @@ Please refrain from using the `snap` version of `FFmpeg` as it has serval issues
 
 ## qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
 
-If you're on linux and experience this, you need to install some more packages for xcb. On Ubuntu those are: 
+If you're on linux and experience this, you need to install some more packages for xcb. 
+
+
+### Ubuntu
 
 ```
 sudo apt install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev
 ```
 
-Debian 10 users there is a [bug with QT5](https://bugreports.qt.io/browse/QTBUG-88688) currently, and you will have to link `libxcb-util.so.0` to `libxcb-util.so.1`
+### openSUSE 
 
 ```
-# Make sure it's at the same place on your system
-# find / -name libxcb-util.so.0
-
-ln -s /usr/lib/x86_64-linux-gnu/libxcb-util.so.0 /usr/lib/x86_64-linux-gnu/libxcb-util.so.1
+zypper install libgthread-2 Mesa-libGL1 libxkbcommon0 qt6-wayland
 ```
+
 
 If you're still having issues please set the env variable `QT_DEBUG_PLUGINS=1` and put the output into an issue for me to look at
 
