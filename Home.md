@@ -21,7 +21,7 @@ You can find static downloads for Mac and Linux linked on [FFmpeg's download pag
 
 ### Windows
 
-[BtbN's Windows FFmpeg builds](https://github.com/BtbN/FFmpeg-Builds) is the most complete build that I currently recommend for Windows users. 
+[BtbN's Windows FFmpeg builds](https://github.com/BtbN/FFmpeg-Builds/releases) is the most complete build that I currently recommend for Windows users. 
 
 Other options: 
 * [Windows FFmpeg (and more) auto builder](https://github.com/m-ab-s/media-autobuild_suite)
@@ -29,6 +29,11 @@ Other options:
 * [FFmpeg compilation guide](https://trac.ffmpeg.org/wiki/CompilationGuide)
 
 ### Linux
+
+[BtbN's Linux FFmeg builds](https://github.com/BtbN/FFmpeg-Builds/releases)
+
+<details>
+<summary>Custom Compile</summary>
 
 As well as static binaries, you can compile it yourself to get the best compatibility with FastFlix. 
 
@@ -48,6 +53,8 @@ cd ffmpeg-build-script
 ``` 
 
 Note: This repo currently mixes GPL and non-free together, so if you want support for x265/x264 you will also get options like `fdk-aac` and it becomes a non-redistributable build. You can use it yourself just fine, but cannot send it to other people / share it online. 
+
+</details>
 
 
 ## Hardware encoders
