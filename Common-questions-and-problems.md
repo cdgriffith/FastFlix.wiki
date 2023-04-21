@@ -12,6 +12,12 @@
 
 # Linux
 
+## WSL (Ubuntu) 
+
+```
+sudo apt install libgl libegl libfontconfig libxkbcommon0 libwayland-cursor0
+```
+
 ## LibOpenGL.so.0 no shared object
 
 Make sure you have `libopengl0` installed through your package manager. It may go by a close but different name so may need to search for it.
