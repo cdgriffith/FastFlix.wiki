@@ -52,12 +52,29 @@ sudo apt install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb
 zypper install libgthread-2 Mesa-libGL1 libxkbcommon0 qt6-wayland
 ```
 
+### Figuring out what's missing
 
 If you're still having issues please set the env variable `QT_DEBUG_PLUGINS=1` and put the output into an issue for me to look at
 
 ```
 QT_DEBUG_PLUGINS=1 ./FastFlix
 ```
+
+You will probably see a block like: 
+
+```
+qt.core.library: "/venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so" cannot load: 
+Cannot load library /venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so: 
+(libxcb-cursor.so.0: cannot open shared object file: No such file or directory)
+
+qt.core.plugin.loader: QLibraryPrivate::loadPlugin failed on "/venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so" 
+: "Cannot load library /venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so: 
+(libxcb-cursor.so.0: cannot open shared object file: No such file or directory)"
+
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+```
+
+Notice how it says it cannot find `libxcb-cursor.so.0`, which means you should search your package manager for that name before the `.so.*` part, aka in this case if I look in `apt` for `libxcb-cursor`  I will see there  is `libxcb-cursor0` (there is also a `-dev` package, but you do not need those.)  After installing any it says it's missing, it should work.
 
 
 ## Fontconfig error: Cannot load config file from /etc/fonts/fonts.conf
