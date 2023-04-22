@@ -43,7 +43,7 @@ If you're on linux and experience this, you need to install some more packages f
 ### Ubuntu
 
 ```
-sudo apt install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev
+sudo apt install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev libxcb-cursor0
 ```
 
 ### openSUSE 
