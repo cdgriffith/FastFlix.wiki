@@ -87,6 +87,10 @@ mv /etc/fonts /etc/fonts.bak
 sudo apt install fontconfig --reinstall
 ```
 
+## VAAPI: the requested VAProfile is not supported
+
+Make sure you ase using the non-free mesa driver, for intel on ubuntu that is called `intel-media-va-driver-non-free`
+
 # FastFlix 
 
 ## High memory usage
