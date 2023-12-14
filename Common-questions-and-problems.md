@@ -4,6 +4,7 @@
   * [Snap unsupported](#snap-unsupported)
   * [qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.](#qtqpaplugin--could-not-load-the-qt-platform-plugin--xcb--in----even-though-it-was-found)
   * [Fontconfig error: Cannot load config file from /etc/fonts/fonts.conf](#fontconfig-error--cannot-load-config-file-from--etc-fonts-fontsconf)
+  * [Cannot mix incompatible QT library](https://github.com/cdgriffith/FastFlix/wiki/Common-questions-and-problems#cannot-mix-incompatible-qt-library--with-this-library-)
 - [FastFlix](#fastflix)
   * [High memory usage](#high-memory-usage)
   * [Too many packets buffered for output stream 0:1.](#too-many-packets-buffered-for-output-stream-0-1)
