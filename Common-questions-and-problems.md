@@ -91,6 +91,16 @@ sudo apt install fontconfig --reinstall
 
 Make sure you ase using the non-free mesa driver, for intel on ubuntu that is called `intel-media-va-driver-non-free`
 
+## Cannot mix incompatible Qt library () with this library ()
+
+You will need to add a direct path to the correct QT library as an env variable `LD_LIBRARY_PATH=:/usr/lib/x86_64-linux-gnu/qt6` 
+
+Example by @dacorsa in https://github.com/cdgriffith/FastFlix/issues/535
+
+```
+Exec=env LD_LIBRARY_PATH=:/usr/lib/x86_64-linux-gnu/qt6 ; cd /app/FastFlix/ ; . venv/bin/activate ; venv/bin/python -m fastflix
+```
+
 # FastFlix 
 
 ## High memory usage
