@@ -1,4 +1,8 @@
-To create a new profile in FastFlix, first load an example video file you would want to use with the profile. 
+## Load Video
+
+First load an example video file you would want to use with the profile. 
+
+<img width="150" height="153" alt="Screenshot 2025-10-18 142922" src="https://github.com/user-attachments/assets/9e24c17b-4aca-4160-9cbd-0c71a04f174f" />
 
 ## Select Encoder
 
